@@ -1,6 +1,6 @@
 ---
 tipo: competencia
-estado: borrador
+estado: publicado
 ---
 
 # IREC 2027 — Midland, Estados Unidos

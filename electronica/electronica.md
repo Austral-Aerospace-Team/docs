@@ -1,3 +1,7 @@
+---
+estado: publicado
+---
+
 # Electrónica
 
 Cada integrante puede seguir una parte distinta del trabajo y volver al mismo reglamento de referencia. Este es el recorrido desde la regla hasta el circuito:

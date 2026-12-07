@@ -1,3 +1,7 @@
+---
+estado: publicado
+---
+
 # Plantillas de notas
 
 Copiá la plantilla que corresponda y completá los campos que conozcas. También podés activar el complemento integrado **Plantillas** de Obsidian y elegir `plantillas` como carpeta de plantillas.

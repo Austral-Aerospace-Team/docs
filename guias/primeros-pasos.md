@@ -1,3 +1,7 @@
+---
+estado: publicado
+---
+
 # Primeros pasos
 
 1. Volvé al [mapa de entrada](../README.md) y abrí [Iteraciones](../iteraciones/iteraciones.md). Elegí la versión sobre la que querés trabajar.

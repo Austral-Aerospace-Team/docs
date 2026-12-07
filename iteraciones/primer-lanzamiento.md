@@ -1,3 +1,7 @@
+---
+estado: publicado
+---
+
 # Primer lanzamiento
 
 **Fuente:** relatos del equipo de electrónica. Fecha y competencia por confirmar.

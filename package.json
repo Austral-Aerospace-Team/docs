@@ -1,0 +1,14 @@
+{
+  "name": "austral-aerospace-docs",
+  "private": true,
+  "packageManager": "bun@1.4.3",
+  "scripts": {
+    "build": "bun web/preparar.mjs && bun --bun vitepress build web",
+    "preview": "bun --bun vitepress preview web",
+    "test": "bun test web/publicacion.test.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4",
+    "yaml": "2.9.1"
+  }
+}

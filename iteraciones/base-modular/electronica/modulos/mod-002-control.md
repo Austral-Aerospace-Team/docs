@@ -1,6 +1,7 @@
 ---
 tipo: modulo
-estado: borrador
+categoria: Electrónica
+estado: publicado
 ---
 
 # MOD-002 — Control

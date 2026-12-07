@@ -1,3 +1,7 @@
+---
+estado: publicado
+---
+
 # Iteraciones
 
 Una iteración es una versión del proyecto con alcance propio. Puede responder a una edición de una competencia o ser de exploración. Cada una enlaza los requisitos que toma como referencia y conserva el contexto de sus decisiones.

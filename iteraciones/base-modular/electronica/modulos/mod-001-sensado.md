@@ -1,6 +1,7 @@
 ---
 tipo: modulo
-estado: borrador
+categoria: Electrónica
+estado: publicado
 ---
 
 # MOD-001 — Sensado

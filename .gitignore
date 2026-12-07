@@ -1,3 +1,8 @@
 .DS_Store
 .obsidian/
 .trash/
+node_modules/
+web/.generado/
+web/.vitepress/cache/
+web/.vitepress/dist/
+.vercel/

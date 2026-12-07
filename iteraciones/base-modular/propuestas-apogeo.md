@@ -1,6 +1,8 @@
 ---
 tipo: propuesta
-estado: en-revision
+categoria: Electrónica
+estado: publicado
+revision: en-revision
 ---
 
 # Apogeo: ¿qué método evaluamos primero?

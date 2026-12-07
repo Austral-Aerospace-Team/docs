@@ -15,4 +15,5 @@ Esta es la bóveda de documentación del Austral Aerospace Team. Escribí en esp
 - Separá **hechos, propuestas, decisiones y preguntas**. Citá edición y sección del reglamento; si falta información, marcala como `Por confirmar`. No inventes citas, responsables, aprobaciones ni resultados de prueba.
 - Si el equipo te cuenta una reunión o una decisión, registrá cada punto en la nota que corresponda. Recuperá el motivo si se mencionó y dejá las dudas en **Pendientes**.
 - No marques una nota como `vigente` sin confirmación del equipo. Si una decisión cambia, conservá el registro anterior y enlazá su reemplazo.
+- Solo `estado: publicado` autoriza publicar la nota en la web; asignalo únicamente cuando el equipo lo pida.
 - Mantené los cambios acotados al tema. Al crear una nota, enlazala desde la nota padre; al moverla, actualizá sus enlaces entrantes. Antes de cerrar, comprobá que las rutas existen y que la nota se puede encontrar desde un índice.

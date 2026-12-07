@@ -1,6 +1,7 @@
 ---
 tipo: requisitos-internos
-estado: borrador
+categoria: Electrónica
+estado: publicado
 ---
 
 # Requisitos internos de electrónica — base modular

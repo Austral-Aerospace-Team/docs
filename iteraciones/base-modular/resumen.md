@@ -1,6 +1,6 @@
 ---
 tipo: iteracion
-estado: borrador
+estado: publicado
 ---
 
 # Próximo cohete — base modular

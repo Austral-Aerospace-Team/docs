@@ -1,3 +1,7 @@
+---
+estado: publicado
+---
+
 # Austral Aerospace Team
 
 Documentación del equipo universitario de cohetería amateur: qué pide cada competencia, qué estamos trabajando y por qué tomamos cada decisión.
@@ -15,5 +19,14 @@ Documentación del equipo universitario de cohetería amateur: qué pide cada co
 | Ediciones, fuentes oficiales y requisitos, incluso de competencias de simulación | [Competencias](competencias/competencias.md) |
 | El alcance, las decisiones y la evidencia de cada versión | [Iteraciones](iteraciones/iteraciones.md) |
 | Cómo pasar de un requisito a un circuito | [Electrónica](electronica/electronica.md) |
+| Diapositivas para la próxima reunión | [Electrónica: qué vamos a probar primero](presentaciones/reunion-electronica.md) |
 
 Las notas usan Markdown y enlaces relativos: también podés recorrerlas desde GitHub o un editor de texto.
+
+## Web del equipo
+
+Para publicar una nota, poné `estado: publicado` en sus propiedades de Obsidian. La [guía de colaboración](guias/colaboracion.md#publicar-en-la-web) incluye un ejemplo. La portada, el menú y el buscador se generan con esas notas.
+
+- **Vista previa local:** con Bun, ejecutá `bun install --frozen-lockfile`, `bun run build` y `bun run preview`. Abrí la dirección que aparece en la terminal. Repetí el build después de editar las notas.
+- **Vercel:** importá este repositorio y dejá la raíz del proyecto en `.`. `vercel.json` configura la instalación con Bun, la compilación y la carpeta de salida. Cada push a la rama de producción vuelve a generar el sitio.
+- **Acceso solo para integrantes:** antes de compartir la web, configurá la protección de acceso de Vercel para producción y las vistas previas. `estado: publicado` elige las notas que se muestran; no restringe quién puede leer el sitio.
