@@ -12,6 +12,7 @@ Esta es la bóveda de documentación del Austral Aerospace Team. Escribí en esp
 
 - Una nota por tema. Actualizá la fuente existente y enlazala desde otras notas. Usá rutas relativas de Markdown (`[texto](ruta.md)`), también al enlazar una fuente local.
 - En electrónica, conservá la trazabilidad: **reglamento → requisito → módulo y función abstracta → selección concreta → circuito**. Cada nota enlaza el paso que la justifica. Las decisiones enlazan lo que cambian; las verificaciones enlazan lo que evalúan.
+- El repo es público: no escribas credenciales, datos personales, acuerdos con sponsors ni documentos de terceros de difusión restringida. Ante la duda, preguntá. Ver la [guía de colaboración](guias/colaboracion.md#este-repo-es-publico).
 - Separá **hechos, propuestas, decisiones y preguntas**. Citá edición y sección del reglamento; si falta información, marcala como `Por confirmar`. No inventes citas, responsables, aprobaciones ni resultados de prueba.
 - Si el equipo te cuenta una reunión o una decisión, registrá cada punto en la nota que corresponda. Recuperá el motivo si se mencionó y dejá las dudas en **Pendientes**.
 - No marques una nota como `vigente` sin confirmación del equipo. Si una decisión cambia, conservá el registro anterior y enlazá su reemplazo.

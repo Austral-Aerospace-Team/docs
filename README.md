@@ -29,4 +29,4 @@ Para publicar una nota, poné `estado: publicado` en sus propiedades de Obsidian
 
 - **Vista previa local:** con Bun, ejecutá `bun install --frozen-lockfile`, `bun run build` y `bun run preview`. Abrí la dirección que aparece en la terminal. Repetí el build después de editar las notas.
 - **Vercel:** importá este repositorio y dejá la raíz del proyecto en `.`. `vercel.json` configura la instalación con Bun, la compilación y la carpeta de salida. Cada push a la rama de producción vuelve a generar el sitio.
-- **Acceso solo para integrantes:** antes de compartir la web, configurá la protección de acceso de Vercel para producción y las vistas previas. `estado: publicado` elige las notas que se muestran; no restringe quién puede leer el sitio.
+- **Repo público:** todo lo que se sube a este repositorio se puede leer en GitHub, aunque la nota no tenga `estado: publicado`. Ese estado solo elige qué notas muestra la web. No subas información sensible; ver la [guía de colaboración](guias/colaboracion.md#este-repo-es-publico).

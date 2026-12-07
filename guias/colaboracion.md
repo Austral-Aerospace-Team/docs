@@ -4,6 +4,19 @@ estado: publicado
 
 # Colaboración
 
+## Este repo es público
+
+Cualquier persona puede leer todo el repositorio en GitHub, incluidas las notas sin `estado: publicado` y el historial de cambios. Borrar algo después no lo saca del historial.
+
+No subas:
+
+- contraseñas, tokens, claves de API ni archivos de configuración con credenciales;
+- datos personales: teléfonos, correos, documentos, direcciones ni datos médicos;
+- acuerdos o montos con sponsors, presupuestos internos o información que un tercero compartió con el equipo en confianza;
+- documentos de competencias o proveedores cuya difusión no esté permitida. Enlazá la fuente oficial en lugar de copiarla.
+
+Si tenés dudas, preguntá antes de subirlo. Si algo sensible ya se subió, avisá enseguida: además de borrarlo, hay que cambiar la credencial o pedir que se limpie el historial.
+
 ## Dónde escribir
 
 - **Reglamento y requisito:** en la edición correspondiente de [Competencias](../competencias/competencias.md). Citá la fuente oficial, su versión y la sección; si el equipo agrega un requisito propio, marcá ese origen.
