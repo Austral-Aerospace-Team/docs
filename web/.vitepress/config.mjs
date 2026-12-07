@@ -5,6 +5,8 @@ import { defineConfig } from 'vitepress'
 const fuente = resolve('web/.generado')
 const menu = JSON.parse(readFileSync(resolve(fuente, 'paginas.json'), 'utf8'))
 const paginas = menu.flatMap(grupo => grupo.items)
+// Las vistas previas (WhatsApp, etc.) necesitan la URL absoluta de la imagen; Vercel la expone al compilar.
+const sitio = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : ''
 const publicas = new Set(['index.md', ...paginas.map(({ link }) => link.slice(1) + '.md')])
 
 export default defineConfig({
@@ -13,6 +15,21 @@ export default defineConfig({
   description: 'Documentación del equipo universitario de cohetería amateur.',
   srcDir: '.generado',
   cleanUrls: true,
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', href: '/icono.png' }],
+    ['link', { rel: 'apple-touch-icon', href: '/icono.png' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'Austral Aerospace Team' }],
+    ['meta', { property: 'og:image', content: `${sitio}/compartir.jpg` }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }]
+  ],
+  transformHead: ({ pageData, siteData }) => [
+    ['meta', { property: 'og:title', content: pageData.title || siteData.title }],
+    ['meta', { property: 'og:description', content: pageData.description || siteData.description }],
+    ...(sitio ? [['meta', { property: 'og:url', content: `${sitio}/${pageData.relativePath.replace(/(index)?\.md$/, '')}` }]] : [])
+  ],
   themeConfig: {
     nav: [{ text: 'Inicio', link: '/' }],
     sidebar: menu,

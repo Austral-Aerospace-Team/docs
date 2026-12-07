@@ -1,4 +1,4 @@
-import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { basename, dirname, join } from 'node:path'
 import { parse } from 'yaml'
 
@@ -22,6 +22,8 @@ function* archivos(dir, carpeta = '') {
 export function preparar(repo, salida) {
   rmSync(salida, { recursive: true, force: true })
   mkdirSync(join(salida, 'notas'), { recursive: true })
+  // VitePress sirve los estáticos desde srcDir/public, que se regenera en cada build.
+  if (existsSync(join(repo, 'web/public'))) cpSync(join(repo, 'web/public'), join(salida, 'public'), { recursive: true })
   const grupos = new Map()
   for (const ruta of archivos(repo)) {
     const nota = readFileSync(join(repo, ruta), 'utf8')
