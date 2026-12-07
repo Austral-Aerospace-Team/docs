@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"0000000000000001","type":"file","file":"README.md","x":0,"y":0,"width":420,"height":320},
+		{"id":"0000000000000002","type":"file","file":"competencias/competencias.md","x":520,"y":-320,"width":380,"height":250},
+		{"id":"0000000000000003","type":"file","file":"iteraciones/iteraciones.md","x":520,"y":10,"width":380,"height":250},
+		{"id":"0000000000000004","type":"file","file":"electronica/electronica.md","x":520,"y":340,"width":380,"height":250},
+		{"id":"0000000000000005","type":"file","file":"guias/primeros-pasos.md","x":-480,"y":-160,"width":380,"height":250},
+		{"id":"0000000000000006","type":"file","file":"guias/colaboracion.md","x":-480,"y":180,"width":380,"height":250},
+		{"id":"0000000000000007","type":"file","file":"guias/plantillas.md","x":-960,"y":180,"width":380,"height":250}
+	],
+	"edges":[
+		{"id":"0000000000000008","fromNode":"0000000000000001","fromSide":"right","toNode":"0000000000000002","toSide":"left"},
+		{"id":"0000000000000009","fromNode":"0000000000000001","fromSide":"right","toNode":"0000000000000003","toSide":"left"},
+		{"id":"000000000000000a","fromNode":"0000000000000001","fromSide":"right","toNode":"0000000000000004","toSide":"left"},
+		{"id":"000000000000000b","fromNode":"0000000000000001","fromSide":"left","toNode":"0000000000000005","toSide":"right"},
+		{"id":"000000000000000c","fromNode":"0000000000000001","fromSide":"left","toNode":"0000000000000006","toSide":"right"},
+		{"id":"000000000000000d","fromNode":"0000000000000006","fromSide":"left","toNode":"0000000000000007","toSide":"right"}
+	]
+}
