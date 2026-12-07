@@ -1,0 +1,7 @@
+{
+  "userIgnoreFilters": [
+    "node_modules/",
+    "web/.generado/",
+    "web/.vitepress/"
+  ]
+}
