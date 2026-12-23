@@ -92,6 +92,7 @@ button:disabled { opacity: .4; }
   font-size: .8rem; color: var(--vp-c-text-3);
 }
 .lectura :deep(section h1), .lectura :deep(section h2) { margin-top: 0; padding-top: 0; border: 0; }
+.lectura :deep(img) { max-width: min(100%, 28rem); height: auto; margin: .4rem .6rem .4rem 0; vertical-align: bottom; }
 
 /* Presentación: lienzo 16:9 con colores propios, independiente del tema del sitio. */
 dialog[open] {
@@ -134,6 +135,9 @@ article :deep(tr) { background: transparent !important; border: 0; }
 article :deep(th), article :deep(td) { padding: .5em .7em; border: 1px solid rgb(255 255 255 / .12); background: transparent; color: var(--texto); }
 article :deep(th) { background: rgb(111 163 216 / .18); }
 article :deep(blockquote) { margin: 2cqh 0; padding: .3em 1em; border-left: .4cqw solid var(--acento); color: var(--tenue); }
+article :deep(img) { max-width: 100%; max-height: 24cqh; width: auto; height: auto; object-fit: contain; border-radius: .4cqw; }
+article :deep(img[src$=".svg"]), article :deep(img[src^="data:image/svg"]) { max-height: 40cqh; width: min(100%, 78cqw); }
+article :deep(p:has(img)) { display: flex; flex-wrap: wrap; gap: 1.2cqw; align-items: flex-end; margin: 1cqh 0; }
 
 .diapo { position: relative; }
 .portada article { display: flex; flex-direction: column; justify-content: center; padding-right: 36cqw; }
