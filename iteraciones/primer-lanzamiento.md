@@ -27,4 +27,4 @@ Esta hipótesis **sigue pendiente de confirmación formal**. No hay registros, f
 
 La causa sigue por confirmar.
 
-**Aprendizaje para la [siguiente iteración](base-modular/resumen.md):** el equipo considera que pudo haber sobredimensionado la solución antes de probar la función principal. Es un motivo para revisar el alcance, no una causa demostrada de la falla. La hipótesis del montaje sin ensayo previo refuerza, como propuesta de trabajo, armar y probar el circuito en banco antes de volar; ver [requisitos internos de electrónica](base-modular/requisitos-electronica.md).
+**Aprendizaje para la [siguiente iteración](base-modular/resumen.md):** el equipo considera que pudo haber sobredimensionado la solución antes de probar la función principal. Es un motivo para revisar el alcance, no una causa demostrada de la falla. La hipótesis del montaje sin ensayo previo refuerza, como propuesta de trabajo, armar y probar el circuito en la mesa antes de volar; ver [requisitos internos de electrónica](base-modular/requisitos-electronica.md).

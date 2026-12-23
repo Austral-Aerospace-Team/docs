@@ -2,7 +2,7 @@
   <title id="titulo">Qué no vuela y qué sí vuela</title>
   <desc id="desc">Compara protoboard y cables sueltos con un montaje soldado, conectores con traba, batería sujeta y pruebas antes de volar.</desc>
   <rect width="980" height="430" rx="18" fill="#f4f7fb"/>
-  <text x="36" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#16324f">Montaje y prueba en banco</text>
+  <text x="36" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#16324f">Montaje y prueba en tierra</text>
   <text x="36" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#3d5670">Primero se prueba en la mesa. Al cohete solo sube lo que aguanta una sacudida.</text>
 
   <rect x="36" y="96" width="440" height="300" rx="14" fill="#ffffff" stroke="#e0b4b0"/>
@@ -31,5 +31,5 @@
   <text x="805" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#16324f">batería sujeta</text>
   <text x="540" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Conectores con traba</text>
   <text x="540" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Sacudir y probar continuidad</text>
-  <text x="540" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Ver que la altura se mueve en banco</text>
+  <text x="540" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Ver que la altura se mueve en la mesa</text>
 </svg>

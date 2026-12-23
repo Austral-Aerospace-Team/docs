@@ -9,7 +9,7 @@ fecha: 2026-12-23
 
 Charla corta · 5 a 10 minutos
 
-Un barómetro que podamos probar en banco. Todavía no hay un sensor elegido.
+Un barómetro que podamos probar en la mesa. Todavía no hay un sensor elegido.
 
 ---
 
@@ -24,13 +24,13 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 ---
 
-## Sensores para mirar en banco
+## Sensores para mirar en la mesa
 
-![Módulo breakout BMP390](img/bmp390.jpg)
-![Módulo breakout BMP388](img/bmp388.jpg)
-![Módulo breakout MS5611](img/ms5611.png)
+![Módulo breakout BMP390 (~10 a 12 USD)](img/bmp390.jpg)
+![Módulo breakout BMP388 (~9 a 10 USD)](img/bmp388.jpg)
+![Módulo breakout MS5611 (~4 a 15 USD)](img/ms5611.png)
 
-- **BMP390 y BMP388:** poco ruido. Para banco, usar el módulo armado y taparlo de la luz fuerte.
+- **BMP390 y BMP388:** poco ruido. Para ensayar en la mesa, usar el módulo armado y taparlo de la luz fuerte.
 - **MS5611:** muy usado. Hay que corregir la lectura con la temperatura, y comprar un módulo trazable.
 - Stock y precio local: `Por confirmar`. Son candidatos, no una elección.
 
@@ -38,19 +38,19 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 ## Si no hay stock
 
-![Placa Infineon DPS368 Pressure Shield2Go](img/dps368.png)
-![Módulo breakout BMP280](img/bmp280.jpg)
+![Placa Infineon DPS368 Pressure Shield2Go (~12 a 15 USD)](img/dps368.png)
+![Módulo breakout BMP280 (~1,5 a 6 USD)](img/bmp280.jpg)
 
 - **DPS368:** alternativa moderna, si no aparecen BMP388, BMP390 o MS5611.
 - **BMP280:** más ruidoso, y Bosch ya no lo recomienda para diseños nuevos.
-- El BMP280 sirve solo para banco, si no queda otra opción.
-- Stock local de todos estos módulos: `Por confirmar`.
+- El BMP280 sirve solo para probar en la mesa, si no queda otra opción.
+- Stock local de todos estos módulos: `Por confirmar`. (Precios orientativos internacionales).
 
 ---
 
 ## Qué no usar para el apogeo
 
-![Módulo breakout BMP180, descartado](img/bmp180.jpg)
+![Módulo breakout BMP180 (~0,5 a 6 USD), descartado](img/bmp180.jpg)
 
 ![Qué no usar para detectar el apogeo](img/no-usar.svg)
 
@@ -71,7 +71,7 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 - **OR:** alcanza con que uno avise. No hace falta que los dos digan que sí.
 - **Nivel 1:** un reloj en el mismo micro. **Nivel 2:** dos equipos separados; el segundo espera 1 a 2 s.
-- El nivel 2 no hace falta para la primera prueba en banco, salvo que lo decidamos.
+- El nivel 2 no hace falta para la primera prueba en tierra, salvo que lo decidamos.
 
 ---
 
@@ -87,19 +87,19 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 ## Qué vuela y cómo lo probamos
 
-![Comparación entre protoboard, que no vuela, y montaje soldado, que sí vuela](img/montaje-banco.svg)
+![Comparación entre protoboard, que no vuela, y montaje soldado, que sí vuela](img/montaje-tierra.svg)
 
 - No vuela: protoboard, cables sueltos o batería sin sujetar.
 - Sí vuela: soldado, conectores con traba y batería sujeta.
-- Antes de volar: sacudir, probar continuidad y ver la altura en banco. Todavía no hay resultados.
+- Antes de volar: sacudir, probar continuidad y ver la altura en la mesa. Todavía no hay resultados.
 
 ---
 
 ## Qué proponemos decidir
 
 - Primer método: mirar si la altura dejó de subir.
-- Comparar en banco un BMP390 o BMP388, y un MS5611 de origen trazable.
-- Si no hay stock: DPS368. BMP280 solo para banco.
+- Comparar en la mesa un BMP390 o BMP388, y un MS5611 de origen trazable.
+- Si no hay stock: DPS368. BMP280 solo para la mesa.
 - Pedir a Estructura los agujeros y las medidas. Pedir a Recuperación cómo quiere el aviso de disparo.
 - Nada queda vigente hasta que el equipo lo confirme.
 

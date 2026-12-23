@@ -23,7 +23,7 @@ Los [requisitos internos de electrónica](requisitos-electronica.md) distinguen 
 | [Control](electronica/modulos/mod-002-control.md) | Interpreta las lecturas e informa el estado de detección. |
 | [Alimentación](electronica/modulos/mod-003-alimentacion.md) | Energía para sensado y control. |
 
-Son tres responsabilidades, no una decisión de fabricar tres placas. La [capacidad de ensayo en banco](requisitos-electronica.md#ensayo-en-banco) es necesaria desde la primera versión y atraviesa los módulos.
+Son tres responsabilidades, no una decisión de fabricar tres placas. La [capacidad de ensayo en tierra](requisitos-electronica.md#ensayo-en-tierra) es necesaria desde la primera versión y atraviesa los módulos.
 
 ## Organización actual de Electrónica para investigar
 
@@ -42,7 +42,7 @@ El altímetro y el acelerómetro siguen siendo funciones de Sensado. Control y A
 
 **Propuesta para FR-1:** empezar con un solo método de detección de apogeo —la tendencia de altura del altímetro barométrico— y probarlo antes de sumar otros. Para una etapa posterior, el enfoque multi-método previsto **no es lógica AND** (unanimidad): una falla en un sensor vetaría el disparo y bajaría la confiabilidad. La propuesta a discutir es una **votación ponderada con umbral**: declarar el apogeo cuando se alcance una cierta cantidad de OK según pesos calibrados. El altímetro y el acelerómetro son los sensores previstos; el giroscopio es solo una posibilidad. Varios métodos no implican necesariamente varias placas ni mediciones independientes. Queda por definir cómo se verificará cada método, los pesos y el umbral. La propuesta se refiere a declarar el apogeo; la interfaz con recuperación sigue pendiente (FR-3). El detalle está en [propuestas de apogeo](propuestas-apogeo.md).
 
-**Propuesta de trabajo de Electrónica:** armar, validar y testear el circuito en banco, y trabajar el montaje mecánico en paralelo. El diseño final de la PCB queda para cuando otros departamentos congelen las medidas (`NFR-4`) y la interfaz con Recuperación (`FR-3`). Ver [requisitos internos](requisitos-electronica.md).
+**Propuesta de trabajo de Electrónica:** armar, validar y testear el circuito en la mesa, y trabajar el montaje mecánico en paralelo. El diseño final de la PCB queda para cuando otros departamentos congelen las medidas (`NFR-4`) y la interfaz con Recuperación (`FR-3`). Ver [requisitos internos](requisitos-electronica.md).
 
 **Antecedente:** [primer lanzamiento](../primer-lanzamiento.md). La hipótesis de la falla de ese vuelo sigue pendiente de confirmación formal.
 

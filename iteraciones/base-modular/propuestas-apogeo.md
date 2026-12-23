@@ -77,4 +77,4 @@ En un registro terminado podemos mirar el futuro y señalar la muestra más alta
 - [ ] Elegir **un** método para la primera evaluación y registrar por qué.
 - [ ] Acordar qué anticipación o demora sería aceptable y qué casos impedirían dar el ensayo por aprobado. Tener en cuenta la asimetría: un disparo temprano en ascenso es peor que un retardo corto después del apogeo.
 - [ ] Asignar quién prepara los registros y quién revisa los resultados. Si más adelante se propone votación ponderada, documentar primero qué fallas comparten los métodos, los pesos y el umbral. No usar unanimidad (AND) como criterio de disparo.
-- [ ] Decidir si el timer de respaldo (nivel 1) entra en la primera versión de banco.
+- [ ] Decidir si el timer de respaldo (nivel 1) entra en la primera versión de prueba en la mesa.

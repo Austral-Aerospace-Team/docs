@@ -30,7 +30,7 @@ El altímetro previsto para FR-2 es, en esta etapa, un **barómetro**. Esa lectu
 | NFR-5 | Probar el sistema de punta a punta en distintos entornos. Falta definir los entornos y los criterios de aprobación; todavía no hay resultados registrados.                                   |
 | NFR-6 | Mantener versionado. Falta definir qué elementos se versionan juntos.                                                                                                                        |
 
-### Ensayo en banco
+### Ensayo en tierra
 
 Como parte de **NFR-5**, en una misma prueba el equipo debe poder observar **qué leyó el sistema, cuándo lo leyó y cuándo Control informó el apogeo** (o si no hubo aviso). Así se puede distinguir un problema en la lectura de uno en la interpretación. Queda por acordar cómo se van a observar esos datos y qué resultado se considerará aprobado.
 
@@ -39,7 +39,7 @@ Es una capacidad de ensayo: no exige una cuarta placa, una microSD, una antena n
 **Propuesta de ensayos para el altímetro**, todavía sin resultados:
 
 - Reproducir una traza de altura de OpenRocket, o un perfil equivalente, y ver cuándo el método declara apogeo.
-- Provocar un cambio de presión en banco (jeringa o cámara, o un ascenso real en ascensor o escaleras) y comprobar que la altura se mueve en el sentido esperado.
+- Provocar un cambio de presión en la mesa (jeringa o cámara, o un ascenso real en ascensor o escaleras) y comprobar que la altura se mueve en el sentido esperado.
 - Sacudir y golpear el conjunto ya montado, y verificar continuidad de alimentación, sensores y disparo.
 
 Ninguno de estos ensayos reemplaza el criterio de aprobación, que sigue pendiente.
@@ -48,7 +48,7 @@ Ninguno de estos ensayos reemplaza el criterio de aprobación, que sigue pendien
 
 **Acuerdo de trabajo del departamento de Electrónica** (sesión de trabajo; no congela placa ni componente):
 
-1. Primero armar, validar y testear el circuito en banco.
+1. Primero armar, validar y testear el circuito en la mesa.
 2. Trabajar el montaje mecánico en paralelo.
 3. Dejar el diseño final de la PCB para cuando los otros departamentos congelen las dimensiones (`NFR-4`) y la interfaz con Recuperación (`FR-3`).
 
