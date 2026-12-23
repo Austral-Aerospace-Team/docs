@@ -26,23 +26,24 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 ## Sensores para mirar en la mesa
 
-![Módulo breakout BMP390 (~10 a 12 USD)](img/bmp390.jpg)
-![Módulo breakout BMP388 (~9 a 10 USD)](img/bmp388.jpg)
-![Módulo breakout MS5611 (~4 a 15 USD)](img/ms5611.png)
+| ![BMP390](img/bmp390.jpg) | ![BMP388](img/bmp388.jpg) | ![MS5611](img/ms5611.png) |
+| :---: | :---: | :---: |
+| **BMP390**<br>~10–12 USD | **BMP388**<br>~9–10 USD | **MS5611**<br>~4–15 USD |
 
-- **BMP390 y BMP388:** poco ruido. Para ensayar en la mesa, usar el módulo armado y taparlo de la luz fuerte.
-- **MS5611:** muy usado. Hay que corregir la lectura con la temperatura, y comprar un módulo trazable.
-- Stock y precio local: `Por confirmar`. Son candidatos, no una elección.
+- **BMP390 (~10–12 USD)** y **BMP388 (~9–10 USD):** poco ruido. Para ensayar en la mesa, usar el módulo armado y taparlo de la luz fuerte.
+- **MS5611 (~4–15 USD):** muy usado. Hay que corregir la lectura con la temperatura, y comprar un módulo trazable.
+- Stock local: `Por confirmar`. Son candidatos, no una elección. (Precios orientativos internacionales).
 
 ---
 
 ## Si no hay stock
 
-![Placa Infineon DPS368 Pressure Shield2Go (~12 a 15 USD)](img/dps368.png)
-![Módulo breakout BMP280 (~1,5 a 6 USD)](img/bmp280.jpg)
+| ![DPS368](img/dps368.png) | ![BMP280](img/bmp280.jpg) |
+| :---: | :---: |
+| **DPS368**<br>~12–15 USD | **BMP280**<br>~1,5–6 USD |
 
-- **DPS368:** alternativa moderna, si no aparecen BMP388, BMP390 o MS5611.
-- **BMP280:** más ruidoso, y Bosch ya no lo recomienda para diseños nuevos.
+- **DPS368 (~12–15 USD):** alternativa moderna, si no aparecen BMP388, BMP390 o MS5611.
+- **BMP280 (~1,5–6 USD):** más ruidoso, y Bosch ya no lo recomienda para diseños nuevos.
 - El BMP280 sirve solo para probar en la mesa, si no queda otra opción.
 - Stock local de todos estos módulos: `Por confirmar`. (Precios orientativos internacionales).
 
@@ -50,7 +51,11 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 ## Qué no usar para el apogeo
 
-![Módulo breakout BMP180 (~0,5 a 6 USD), descartado](img/bmp180.jpg)
+| ![BMP180](img/bmp180.jpg) |
+| :---: |
+| **BMP180**<br>~0,5–6 USD |
+
+- **BMP180 (~0,5–6 USD):** obsoleto, descartado.
 
 ![Qué no usar para detectar el apogeo](img/no-usar.svg)
 
