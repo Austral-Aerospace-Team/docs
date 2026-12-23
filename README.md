@@ -20,6 +20,7 @@ Documentación del equipo universitario de cohetería amateur: qué pide cada co
 | El alcance, las decisiones y la evidencia de cada versión | [Iteraciones](iteraciones/iteraciones.md) |
 | Cómo pasar de un requisito a un circuito | [Electrónica](electronica/electronica.md) |
 | Diapositivas para la próxima reunión | [Electrónica: qué vamos a probar primero](presentaciones/reunion-electronica.md) |
+| Selección y uso del altímetro | [Altímetro: qué sensor miramos y cómo usarlo](presentaciones/altimetro-seleccion-uso.md) |
 
 Las notas usan Markdown y enlaces relativos: también podés recorrerlas desde GitHub o un editor de texto.
 

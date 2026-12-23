@@ -17,6 +17,8 @@ estado: publicado
 | FR-3 | Recuperación está a cargo de otro equipo. Queda pendiente que ese equipo indique qué necesita de electrónica; recién entonces se definirá si corresponde una función electrónica y cuál. |
 | FR-4 | Alimentar la electrónica del cohete. |
 
+El altímetro previsto para FR-2 es, en esta etapa, un **barómetro**. Esa lectura exige [puertos estáticos](puertos-estaticos.md) hacia el exterior. La detección de FR-1 se discute en [propuestas de apogeo](propuestas-apogeo.md).
+
 ## NFR — Qué condiciones debe cumplir
 
 | ID    | Condición                                                                                                                                                                                    |
@@ -34,6 +36,41 @@ Como parte de **NFR-5**, en una misma prueba el equipo debe poder observar **qu�
 
 Es una capacidad de ensayo: no exige una cuarta placa, una microSD, una antena ni almacenamiento de datos en vuelo.
 
+**Propuesta de ensayos para el altímetro**, todavía sin resultados:
+
+- Reproducir una traza de altura de OpenRocket, o un perfil equivalente, y ver cuándo el método declara apogeo.
+- Provocar un cambio de presión en banco (jeringa o cámara, o un ascenso real en ascensor o escaleras) y comprobar que la altura se mueve en el sentido esperado.
+- Sacudir y golpear el conjunto ya montado, y verificar continuidad de alimentación, sensores y disparo.
+
+Ninguno de estos ensayos reemplaza el criterio de aprobación, que sigue pendiente.
+
+## Estrategia de trabajo acordada
+
+**Acuerdo de trabajo del departamento de Electrónica** (sesión de trabajo; no congela placa ni componente):
+
+1. Primero armar, validar y testear el circuito en banco.
+2. Trabajar el montaje mecánico en paralelo.
+3. Dejar el diseño final de la PCB para cuando los otros departamentos congelen las dimensiones (`NFR-4`) y la interfaz con Recuperación (`FR-3`).
+
+**Buena práctica propuesta:** ir cerrando el esquemático (por ejemplo en KiCad) en paralelo, para acelerar el layout cuando existan las medidas.
+
+**Regla dura de montaje (NFR-3), para cualquier vuelo:** nunca volar protoboard ni jumpers sueltos. Todo soldado; conectores con traba; batería sujeta mecánicamente; pruebas de sacudida, vibración y continuidad antes de volar. El [primer lanzamiento](../primer-lanzamiento.md) deja como hipótesis, todavía sin confirmar, que un montaje sin ensayo previo pudo desconectar la electrónica en el despegue.
+
+## Contrato mínimo de interfaz
+
+**Propuesta:** Electrónica define y envía un **contrato mínimo de interfaz** a Estructura y a Recuperación, para destrabar el diseño sin quedar bloqueados a la espera de `NFR-4` y `FR-3`.
+
+Ese contrato todavía no está escrito. Como mínimo, la propuesta es pedir:
+
+- A **Estructura:** volumen disponible, forma de fijación, y puertos estáticos según [esta nota](puertos-estaticos.md).
+- A **Recuperación:** qué señal o pulso necesitan para el disparo (`FR-3`), duración y niveles eléctricos cuando los conozcan.
+
+Hasta que ese contrato exista y los otros departamentos respondan, las medidas y la interfaz siguen `Por confirmar`.
+
+## Puertos estáticos
+
+El barómetro necesita ver la presión exterior. La propuesta de área de venteo, cantidad y ubicación de agujeros, sellado y protección contra la luz está en [puertos estáticos](puertos-estaticos.md). Cualquier diámetro de ejemplo es un orden de magnitud sujeto a las medidas finales de `NFR-4`.
+
 ## Mejoras deseables
 
 - Telecomunicación y/o almacenamiento de datos.
@@ -42,7 +79,11 @@ Es una capacidad de ensayo: no exige una cuarta placa, una microSD, una antena n
 - Mayor robustez de la fuente de alimentación.
 - Protección del sistema frente a picos y ruido eléctrico.
 
+El [respaldo de apogeo en dos niveles](propuestas-apogeo.md#respaldo-independiente-en-or) es una propuesta aparte: el nivel 1 (timer) puede discutirse pronto; el nivel 2 (canales independientes) apunta a LASC o IREC.
+
 ## Decisiones pendientes
 
-- **Fabricación:** ¿placa de circuito impreso (PCB) o placa perforada? Falta confirmar si hay un patrocinador para la fabricación.
+- **Fabricación:** ¿placa de circuito impreso (PCB) o placa perforada? Falta confirmar si hay un patrocinador para la fabricación. Mientras tanto, el esquemático puede avanzarse; el layout final espera `NFR-4` y `FR-3`.
 - **Reglamento:** ¿a qué edición y categoría se presentará esta iteración? Revisar las [fuentes de las competencias](../../competencias/competencias.md) antes de fijar requisitos externos.
+- **Interfaz:** redactar y enviar el contrato mínimo a Estructura y Recuperación.
+- **Puertos estáticos:** acordar con Estructura el detalle cuando existan las medidas.

@@ -16,3 +16,5 @@ Cada integrante puede seguir una parte distinta del trabajo y volver al mismo re
 Un **módulo** agrupa funciones relacionadas. Un **componente abstracto** describe una función dentro del módulo, sin nombre comercial: por ejemplo, «indicador de estado». Una **selección concreta** registra qué pieza implementa esa función. Un módulo puede responder a varios requisitos y un requisito puede necesitar varios módulos.
 
 Los requisitos viven en [Competencias](../competencias/competencias.md). Las notas de módulos, selecciones y circuitos viven dentro de la [iteración](../iteraciones/iteraciones.md) donde se usan. Si una elección necesita guardar su contexto y sus alternativas, enlazá una [decisión](../plantillas/decision.md).
+
+Para la iteración actual, el punto de partida de Sensado y la comparación de barómetros están en [MOD-001](../iteraciones/base-modular/electronica/modulos/mod-001-sensado.md) y en la [presentación del altímetro](../presentaciones/altimetro-seleccion-uso.md). La selección concreta se registra cuando el equipo compare opciones en banco.
