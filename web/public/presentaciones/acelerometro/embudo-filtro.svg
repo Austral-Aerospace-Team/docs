@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Fondo -->
+  <rect width="920" height="380" rx="18" fill="#11223b" stroke="#274368" stroke-width="2"/>
+
+  <text x="460" y="34" text-anchor="middle" fill="#e8edf5" font-size="18" font-weight="700">Cómo filtramos el mercado hasta los 9 finalistas activos</text>
+
+  <!-- Etapa 1: Total relevado (trapecio superior) -->
+  <polygon points="80,58 840,58 765,118 155,118" fill="#1d3b5e" stroke="#6fa3d8" stroke-width="2"/>
+  <text x="460" y="85" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="800">31 modelos comerciales relevados</text>
+  <text x="460" y="106" text-anchor="middle" fill="#cfe0f5" font-size="12.5">Acelerómetros puros (3 ejes), IMUs 6 ejes, IMUs 9 ejes y módulos con fusión</text>
+
+  <!-- Etapa 2: Descartes por rango -->
+  <polygon points="155,128 765,128 690,188 230,188" fill="#2a1d24" stroke="#e86c6c" stroke-width="1.8"/>
+  <text x="460" y="155" text-anchor="middle" fill="#f5baba" font-size="15.5" font-weight="700">−15 por rango fuera de objetivo</text>
+  <text x="460" y="176" text-anchor="middle" fill="#d9b4be" font-size="12">11 menores a ±24 g (ADXL345, LIS3DH, MPU-6050, ICM-42688-P...) · 4 Ultra High-G (ADXL375, H3LIS331DL...)</text>
+
+  <!-- Etapa 3: Descartes por magnetómetro / fusión -->
+  <polygon points="230,198 690,198 618,252 302,252" fill="#262335" stroke="#9b87d6" stroke-width="1.8"/>
+  <text x="460" y="222" text-anchor="middle" fill="#d9cff7" font-size="15" font-weight="700">−4 por magnetómetro o fusión en chip</text>
+  <text x="460" y="241" text-anchor="middle" fill="#c3b9e2" font-size="12">MPU-9250, ICM-20948, BNO055, BNO085 (además todos ≤ ±16 g)</text>
+
+  <!-- Etapa 4: Descartes por EOL -->
+  <polygon points="302,262 618,262 558,312 362,312" fill="#2d261a" stroke="#e0a526" stroke-width="1.8"/>
+  <text x="460" y="284" text-anchor="middle" fill="#f7d586" font-size="14.5" font-weight="700">−3 obsoletos / EOL</text>
+  <text x="460" y="302" text-anchor="middle" fill="#e0cfa4" font-size="11.5">KX134-1211, LIS331HH, AIS3624DQ</text>
+
+  <!-- Resultado final -->
+  <rect x="240" y="322" width="440" height="44" rx="22" fill="#133d33" stroke="#4fd18b" stroke-width="2.5"/>
+  <text x="460" y="349" text-anchor="middle" fill="#4fd18b" font-size="16" font-weight="800">9 finalistas activos (8 IMUs 6 ejes + 1 industrial 3 ejes)</text>
+
+  <!-- Etiquetas laterales de conteo acumulado -->
+  <text x="852" y="92" text-anchor="end" fill="#6fa3d8" font-size="12" font-weight="700">31</text>
+  <text x="778" y="162" text-anchor="end" fill="#e86c6c" font-size="12" font-weight="700">→ 16</text>
+  <text x="704" y="229" text-anchor="end" fill="#9b87d6" font-size="12" font-weight="700">→ 12</text>
+  <text x="632" y="291" text-anchor="end" fill="#e0a526" font-size="12" font-weight="700">→ 9</text>
+</svg>
