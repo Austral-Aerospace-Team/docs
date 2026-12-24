@@ -19,7 +19,7 @@ Documentación del equipo universitario de cohetería amateur: qué pide cada co
 | Ediciones, fuentes oficiales y requisitos, incluso de competencias de simulación | [Competencias](competencias/competencias.md) |
 | El alcance, las decisiones y la evidencia de cada versión | [Iteraciones](iteraciones/iteraciones.md) |
 | Cómo pasar de un requisito a un circuito | [Electrónica](electronica/electronica.md) |
-| Diapositivas para la próxima reunión | [Electrónica: qué vamos a probar primero](presentaciones/reunion-electronica.md) · [Selección de acelerómetro](presentaciones/seleccion-acelerometro.md) · [Selección y uso del altímetro](presentaciones/altimetro-seleccion-uso.md) · [Opciones de microcontrolador](presentaciones/opciones-microcontrolador.md) |
+| Diapositivas de las reuniones de Electrónica | [Electrónica: qué vamos a probar primero](presentaciones/reunion-electronica.md) · [Selección de acelerómetro](presentaciones/seleccion-acelerometro.md) · [Selección y uso del altímetro](presentaciones/altimetro-seleccion-uso.md) · [Opciones de microcontrolador](presentaciones/opciones-microcontrolador.md) |
 
 Las notas usan Markdown y enlaces relativos: también podés recorrerlas desde GitHub o un editor de texto.
 

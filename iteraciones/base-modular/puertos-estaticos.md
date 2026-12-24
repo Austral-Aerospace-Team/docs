@@ -41,16 +41,17 @@ El mínimo práctico propuesto para cada agujero es de unos **1,5–2 mm**, aunq
 - Ubicarlos **4 a 5 diámetros por debajo de la base de la ojiva**, lejos de perturbaciones (ojiva, rugosidades, protuberancias, juntas).
 - Perforación **limpia, sin rebabas**: una rebaba cambia el flujo local y ensucia la lectura.
 - **Mamparos sellados** respecto del compartimento de recuperación, para que los gases o la presión de ese compartimento no entren a la bahía del barómetro.
-- **Proteger el sensor MEMS de la luz solar directa.** Varios barómetros MEMS, entre ellos BMP388 y BMP390, son sensibles a la luz; Bosch pide evitar fuentes de luz fuerte sobre el chip. Ver las fichas enlazadas desde la [presentación del altímetro](../../presentaciones/altimetro-seleccion-uso.md).
+- **Proteger el sensor MEMS de la luz solar directa.** Varios barómetros MEMS, entre ellos BMP388 y BMP390, son sensibles a la luz; Bosch pide evitar fuentes de luz fuerte sobre el chip. Ver las fichas enlazadas desde [SEL-001 — Altímetro](electronica/selecciones/sel-001-altimetro.md).
 
 ## Relación con otros requisitos
 
 - [FR-2](requisitos-electronica.md): sin puertos adecuados, la lectura de altura no representa el vuelo.
 - [NFR-4](requisitos-electronica.md): faltan las medidas de la bahía; hasta entonces, cualquier diámetro es un ejemplo.
-- [MOD-001 — Sensado](electronica/modulos/mod-001-sensado.md): el altímetro es la función que consume esta presión.
+- [MOD-001 — Sensado](electronica/modulos/mod-001-sensado.md): el altímetro es la función que consume esta presión. El sensor elegido es el BMP390 ([SEL-001](electronica/selecciones/sel-001-altimetro.md)).
 
 ## Pendientes
 
+- **Hablar con Pomi (jefe del equipo)** para coordinar y aprobar los orificios en el fuselaje del cohete. El altímetro barométrico los necesita para medir bien. Quién lo habla y cuándo: `Por confirmar`. Todavía no hay aprobación.
 - Medidas finales de la bahía (`NFR-4`) y volumen libre real.
 - Quién perfora y sella: Electrónica propone el requisito; Estructura define el fuselaje. Falta el acuerdo.
 - Confirmar con Estructura la posición respecto de la ojiva y de otras discontinuidades del tubo.

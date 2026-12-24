@@ -17,7 +17,7 @@ estado: publicado
 | FR-3 | Recuperación está a cargo de otro equipo. Queda pendiente que ese equipo indique qué necesita de electrónica; recién entonces se definirá si corresponde una función electrónica y cuál. |
 | FR-4 | Alimentar la electrónica del cohete. |
 
-El altímetro previsto para FR-2 es, en esta etapa, un **barómetro**. Esa lectura exige [puertos estáticos](puertos-estaticos.md) hacia el exterior. La detección de FR-1 se discute en [propuestas de apogeo](propuestas-apogeo.md).
+El altímetro previsto para FR-2 es, en esta etapa, un **barómetro**: se eligió el BMP390 ([SEL-001](electronica/selecciones/sel-001-altimetro.md)). Esa lectura exige [puertos estáticos](puertos-estaticos.md) hacia el exterior. La selección del acelerómetro sigue abierta ([SEL-002](electronica/selecciones/sel-002-acelerometro.md)). La detección de FR-1 se discute en [propuestas de apogeo](propuestas-apogeo.md).
 
 ## NFR — Qué condiciones debe cumplir
 
@@ -86,4 +86,8 @@ El [respaldo de apogeo en dos niveles](propuestas-apogeo.md#respaldo-independien
 - **Fabricación:** ¿placa de circuito impreso (PCB) o placa perforada? Falta confirmar si hay un patrocinador para la fabricación. Mientras tanto, el esquemático puede avanzarse; el layout final espera `NFR-4` y `FR-3`.
 - **Reglamento:** ¿a qué edición y categoría se presentará esta iteración? Revisar las [fuentes de las competencias](../../competencias/competencias.md) antes de fijar requisitos externos.
 - **Interfaz:** redactar y enviar el contrato mínimo a Estructura y Recuperación.
-- **Puertos estáticos:** acordar con Estructura el detalle cuando existan las medidas.
+- **Puertos estáticos:** [hablar con Pomi](puertos-estaticos.md#pendientes), jefe del equipo, para coordinar y aprobar los orificios en el fuselaje. Acordar con Estructura el detalle cuando existan las medidas.
+- **Controlador:** elegir entre ESP32, ESP32-S3 y XIAO ESP32-S3 según presupuesto, espacio y peso (`NFR-4`). Ver [SEL-003](electronica/selecciones/sel-003-controlador.md).
+- **Acelerómetro:** validar en tierra y cerrar la selección para el vuelo. Ver [SEL-002](electronica/selecciones/sel-002-acelerometro.md).
+- **Alimentación:** investigar a fondo las opciones debatidas. Ver [MOD-003](electronica/modulos/mod-003-alimentacion.md#pendientes).
+- **Presupuesto:** cargar costos verificados en el [borrador de presupuesto](presupuesto.md).

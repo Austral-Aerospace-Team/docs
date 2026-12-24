@@ -17,4 +17,13 @@ Un **módulo** agrupa funciones relacionadas. Un **componente abstracto** descri
 
 Los requisitos viven en [Competencias](../competencias/competencias.md). Las notas de módulos, selecciones y circuitos viven dentro de la [iteración](../iteraciones/iteraciones.md) donde se usan. Si una elección necesita guardar su contexto y sus alternativas, enlazá una [decisión](../plantillas/decision.md).
 
-Para la iteración actual, el punto de partida de Sensado y la comparación de barómetros están en [MOD-001](../iteraciones/base-modular/electronica/modulos/mod-001-sensado.md) y en la [presentación del altímetro](../presentaciones/altimetro-seleccion-uso.md). La selección concreta se registra cuando el equipo compare opciones en la mesa.
+## Iteración actual: base modular
+
+| Módulo | Selección | Estado |
+| --- | --- | --- |
+| [Sensado](../iteraciones/base-modular/electronica/modulos/mod-001-sensado.md) | [SEL-001 — Altímetro](../iteraciones/base-modular/electronica/selecciones/sel-001-altimetro.md) | Elegido: BMP390 |
+| [Sensado](../iteraciones/base-modular/electronica/modulos/mod-001-sensado.md) | [SEL-002 — Acelerómetro](../iteraciones/base-modular/electronica/selecciones/sel-002-acelerometro.md) | Abierto a validación en tierra |
+| [Control](../iteraciones/base-modular/electronica/modulos/mod-002-control.md) | [SEL-003 — Controlador](../iteraciones/base-modular/electronica/selecciones/sel-003-controlador.md) | Tres opciones en evaluación |
+| [Alimentación](../iteraciones/base-modular/electronica/modulos/mod-003-alimentacion.md) | Sin nota de selección | Sin definir |
+
+Los costos se van a cargar en el [presupuesto](../iteraciones/base-modular/presupuesto.md), todavía en borrador.

@@ -9,7 +9,9 @@ fecha: 2026-12-23
 
 Charla corta · 5 a 10 minutos
 
-Un barómetro que podamos probar en la mesa. Todavía no hay un sensor elegido.
+Un barómetro que podamos probar en la mesa.
+
+**Resultado de la reunión:** elegimos el BMP390. Plan B, si no se consigue: BMP388. Ver [SEL-001](../iteraciones/base-modular/electronica/selecciones/sel-001-altimetro.md).
 
 ---
 
@@ -32,7 +34,7 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 - **BMP390 (~10–12 USD)** y **BMP388 (~9–10 USD):** poco ruido. Para ensayar en la mesa, usar el módulo armado y taparlo de la luz fuerte.
 - **MS5611 (~4–15 USD):** muy usado. Hay que corregir la lectura con la temperatura, y comprar un módulo trazable.
-- Stock local: `Por confirmar`. Son candidatos, no una elección. (Precios orientativos internacionales).
+- Stock local: `Por confirmar`. Elegido: BMP390; plan B: BMP388. El MS5611 queda como alternativa comparada. (Precios orientativos internacionales).
 
 ---
 
@@ -42,6 +44,7 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 | :---: | :---: |
 | **DPS368**<br>~12–15 USD | **BMP280**<br>~1,5–6 USD |
 
+- Plan B acordado: BMP388. Estas son otras alternativas comparadas.
 - **DPS368 (~12–15 USD):** alternativa moderna, si no aparecen BMP388, BMP390 o MS5611.
 - **BMP280 (~1,5–6 USD):** más ruidoso, y Bosch ya no lo recomienda para diseños nuevos.
 - El BMP280 sirve solo para probar en la mesa, si no queda otra opción.
@@ -96,12 +99,12 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 ---
 
-## Qué proponemos decidir
+## Qué decidimos y qué falta
 
-- Primer método: mirar si la altura dejó de subir.
-- Comparar en la mesa un BMP390 o BMP388, y un MS5611 de origen trazable.
-- Si no hay stock: DPS368. BMP280 solo para la mesa.
-- Pedir a Estructura los agujeros y las medidas. Pedir a Recuperación cómo quiere el aviso de disparo.
-- Nada queda vigente hasta que el equipo lo confirme.
+- **Decidido:** BMP390; si no se consigue, BMP388.
+- **Propuesta previa a la reunión:** comparar en la mesa un BMP390 o BMP388 con un MS5611 trazable; sin stock, DPS368, y BMP280 solo para la mesa.
+- **Falta elegir el primer método.** Proponemos mirar si la altura dejó de subir.
+- **Falta coordinar los agujeros** con Pomi, jefe del equipo, y pedir las medidas a Estructura.
+- **Falta preguntar** a Recuperación cómo quiere el aviso de disparo.
 
 Fotos: Adafruit Industries, CC BY-SA 3.0; Boardoza, CC BY-SA 4.0; Infineon Technologies AG, MIT. [Créditos](img/CREDITOS.md).
