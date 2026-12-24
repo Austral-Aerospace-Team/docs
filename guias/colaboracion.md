@@ -51,7 +51,7 @@ Creá un Markdown en `presentaciones/`, con la misma propiedad `estado: publicad
 
 La plantilla muestra el logo, el área, la fecha y el número de diapositiva. Indicá el área con `area: Electrónica`. Si agregás `fecha: AAAA-MM-DD`, se muestra esa fecha; si no, aparece la del día en que se presenta. El logo completo de la portada está en `web/.vitepress/theme/logo.png` y el emblema del encabezado, en `emblema.png` dentro de esa misma carpeta.
 
-En la web, abrí la presentación y elegí **Presentar**. Avanzá o retrocedé con las flechas o los botones; **Esc** o **Salir** vuelve a la lectura. Tenés un [ejemplo para la reunión de electrónica](../presentaciones/reunion-electronica.md).
+En la web, abrí la presentación y elegí **Presentar**. Avanzá o retrocedé con las flechas o los botones; **Esc** o **Salir** vuelve a la lectura. Tenés un [ejemplo para la reunión de electrónica](../presentaciones/reunion-electronica.md) y la presentación de [selección y uso del altímetro](../presentaciones/altimetro-seleccion-uso.md).
 
 ## Cómo trabajar en paralelo
 

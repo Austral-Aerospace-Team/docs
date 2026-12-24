@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Qué no vuela y qué sí vuela</title>
+  <desc id="desc">Compara protoboard y cables sueltos con un montaje soldado, conectores con traba, batería sujeta y pruebas antes de volar.</desc>
+  <rect width="980" height="430" rx="18" fill="#f4f7fb"/>
+  <text x="36" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#16324f">Montaje y prueba en tierra</text>
+  <text x="36" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#3d5670">Primero se prueba en la mesa. Al cohete solo sube lo que aguanta una sacudida.</text>
+
+  <rect x="36" y="96" width="440" height="300" rx="14" fill="#ffffff" stroke="#e0b4b0"/>
+  <rect x="504" y="96" width="440" height="300" rx="14" fill="#ffffff" stroke="#b7d7c6"/>
+  <text x="56" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#8e241c">No vuela</text>
+  <text x="524" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f7a4d">Sí vuela</text>
+
+  <rect x="70" y="156" width="200" height="120" rx="8" fill="#f6d5d2" stroke="#8e241c"/>
+  <g fill="#8e241c">
+    <circle cx="96" cy="182" r="4"/><circle cx="122" cy="182" r="4"/><circle cx="148" cy="182" r="4"/><circle cx="174" cy="182" r="4"/><circle cx="200" cy="182" r="4"/><circle cx="226" cy="182" r="4"/>
+    <circle cx="96" cy="208" r="4"/><circle cx="122" cy="208" r="4"/><circle cx="148" cy="208" r="4"/><circle cx="174" cy="208" r="4"/><circle cx="200" cy="208" r="4"/><circle cx="226" cy="208" r="4"/>
+    <circle cx="96" cy="234" r="4"/><circle cx="122" cy="234" r="4"/><circle cx="148" cy="234" r="4"/><circle cx="174" cy="234" r="4"/><circle cx="200" cy="234" r="4"/><circle cx="226" cy="234" r="4"/>
+  </g>
+  <path d="M250 176 C 290 150, 320 210, 360 170" fill="none" stroke="#8e241c" stroke-width="4"/>
+  <path d="M250 220 C 300 250, 330 190, 390 230" fill="none" stroke="#8e241c" stroke-width="4"/>
+  <text x="70" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Protoboard y jumpers sueltos</text>
+  <text x="70" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Cables que se salen al sacudir</text>
+  <text x="70" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Batería sin sujetar</text>
+
+  <rect x="540" y="156" width="170" height="100" rx="8" fill="#d7efe4" stroke="#1f7a4d" stroke-width="2"/>
+  <text x="625" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324f">placa soldada</text>
+  <text x="625" y="224" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">sin cables flojos</text>
+  <rect x="730" y="168" width="70" height="36" rx="6" fill="#d9e6f5" stroke="#2f6f9f"/>
+  <text x="765" y="191" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#16324f">traba</text>
+  <rect x="730" y="220" width="150" height="42" rx="8" fill="#f8e2b8" stroke="#b5811a"/>
+  <text x="805" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#16324f">batería sujeta</text>
+  <text x="540" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Conectores con traba</text>
+  <text x="540" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Sacudir y probar continuidad</text>
+  <text x="540" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">Ver que la altura se mueve en la mesa</text>
+</svg>

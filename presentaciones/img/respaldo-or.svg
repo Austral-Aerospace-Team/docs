@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Respaldo en OR: nivel 1 y nivel 2</title>
+  <desc id="desc">Compara un timer de respaldo en el mismo micro con dos canales independientes. En los dos casos alcanza con que uno dispare.</desc>
+  <rect width="980" height="430" rx="18" fill="#f4f7fb"/>
+  <text x="36" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#16324f">Respaldo en OR</text>
+  <text x="36" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#3d5670">Alcanza con que uno avise. No hace falta que los dos digan que sí.</text>
+
+  <rect x="36" y="96" width="440" height="300" rx="14" fill="#ffffff" stroke="#c5d4e4"/>
+  <rect x="504" y="96" width="440" height="300" rx="14" fill="#ffffff" stroke="#c5d4e4"/>
+
+  <text x="56" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#16324f">Nivel 1 · mismo micro</text>
+  <text x="56" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#3d5670">Pensado para DACE. Todavía es propuesta.</text>
+
+  <rect x="70" y="180" width="170" height="70" rx="10" fill="#d7efe4" stroke="#1f7a4d"/>
+  <text x="155" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324f">Barómetro</text>
+  <text x="155" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">mira la altura</text>
+
+  <rect x="270" y="180" width="170" height="70" rx="10" fill="#f8e2b8" stroke="#b5811a"/>
+  <text x="355" y="210" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324f">Timer</text>
+  <text x="355" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">tiempo + margen</text>
+
+  <path d="M155 250 L155 286 L230 286" fill="none" stroke="#16324f" stroke-width="2"/>
+  <path d="M355 250 L355 286 L280 286" fill="none" stroke="#16324f" stroke-width="2"/>
+  <circle cx="255" cy="286" r="22" fill="#16324f"/>
+  <text x="255" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">OR</text>
+  <path d="M255 308 L255 332" stroke="#16324f" stroke-width="2"/>
+  <text x="255" y="356" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16324f">dispara</text>
+  <text x="56" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#3d5670">Cubre falla del sensor. No cubre micro ni batería.</text>
+
+  <text x="524" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#16324f">Nivel 2 · dos canales</text>
+  <text x="524" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#3d5670">Para LASC o IREC, si el equipo lo pide.</text>
+
+  <rect x="530" y="180" width="180" height="86" rx="10" fill="#d7efe4" stroke="#1f7a4d"/>
+  <text x="620" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324f">Canal A</text>
+  <text x="620" y="234" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">batería, sensor</text>
+  <text x="620" y="252" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">y disparo propios</text>
+
+  <rect x="740" y="180" width="180" height="86" rx="10" fill="#d9e6f5" stroke="#2f6f9f"/>
+  <text x="830" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324f">Canal B</text>
+  <text x="830" y="234" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">independiente</text>
+  <text x="830" y="252" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">espera +1 a +2 s</text>
+
+  <path d="M620 266 L620 300 L700 300" fill="none" stroke="#16324f" stroke-width="2"/>
+  <path d="M830 266 L830 300 L750 300" fill="none" stroke="#16324f" stroke-width="2"/>
+  <circle cx="725" cy="300" r="22" fill="#16324f"/>
+  <text x="725" y="306" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">OR</text>
+  <path d="M725 322 L725 344" stroke="#16324f" stroke-width="2"/>
+  <text x="725" y="366" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16324f">dispara</text>
+  <text x="524" y="382" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#3d5670">Cubre también la falla de un micro o de una batería.</text>
+</svg>

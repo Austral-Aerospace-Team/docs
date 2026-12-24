@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Curva de vuelo y punto seguro para avisar el apogeo</title>
+  <desc id="desc">Altura contra tiempo, con las etapas PAD, BOOST o LOCKOUT, COAST y APOGEE. El aviso seguro queda justo después de la cima.</desc>
+  <rect width="980" height="430" rx="18" fill="#f4f7fb"/>
+  <text x="36" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#16324f">Altura contra tiempo</text>
+  <text x="36" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#3d5670">El aviso seguro llega un poco después de la cima, cuando ya se ve que baja.</text>
+
+  <rect x="78" y="96" width="150" height="250" fill="#d9e6f5"/>
+  <rect x="228" y="96" width="190" height="250" fill="#f8e2b8"/>
+  <rect x="418" y="96" width="300" height="250" fill="#d7efe4"/>
+  <rect x="718" y="96" width="190" height="250" fill="#f6d5d2"/>
+
+  <text x="153" y="368" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16324f">PAD</text>
+  <text x="323" y="368" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16324f">BOOST / LOCKOUT</text>
+  <text x="568" y="368" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16324f">COAST</text>
+  <text x="813" y="368" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#16324f">APOGEE</text>
+
+  <text x="153" y="390" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">en la rampa</text>
+  <text x="323" y="390" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">no dispara</text>
+  <text x="568" y="390" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">mira si ya baja</text>
+  <text x="813" y="390" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#3d5670">avisa y dispara</text>
+
+  <line x1="78" y1="346" x2="920" y2="346" stroke="#16324f" stroke-width="2"/>
+  <line x1="78" y1="346" x2="78" y2="96" stroke="#16324f" stroke-width="2"/>
+  <text x="28" y="220" transform="rotate(-90 28 220)" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#16324f">altura</text>
+  <text x="900" y="414" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#16324f">tiempo</text>
+
+  <path d="M90 330 C 150 328, 190 320, 230 300 C 290 268, 340 210, 400 160 C 470 108, 540 92, 610 108 C 680 124, 740 170, 820 230 C 860 258, 890 286, 910 310" fill="none" stroke="#1f6f8b" stroke-width="5" stroke-linecap="round"/>
+
+  <circle cx="610" cy="108" r="8" fill="#16324f"/>
+  <text x="610" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#16324f">cima</text>
+
+  <circle cx="690" cy="128" r="9" fill="#c0392b"/>
+  <path d="M690 140 L690 168" stroke="#c0392b" stroke-width="2"/>
+  <rect x="700" y="148" width="196" height="52" rx="8" fill="#fff" stroke="#c0392b"/>
+  <text x="798" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#8e241c">disparo seguro</text>
+  <text x="798" y="188" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8e241c">justo después de la cima</text>
+</svg>

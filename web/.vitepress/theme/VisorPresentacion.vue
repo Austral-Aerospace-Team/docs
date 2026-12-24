@@ -159,6 +159,9 @@ article :deep(.tarjeta ul) { margin: .8cqh 0 0; padding-left: 1.2em; }
 article :deep(.tarjeta li) { margin: .5cqh 0; line-height: 1.3; }
 article :deep(.tres-col img) { max-height: 24cqh; margin: .8cqh auto; }
 article :deep(.nota-chica) { font-size: .72em; color: var(--tenue); margin-top: 1cqh; }
+/* Imágenes Markdown: fotos en tablas y diagramas SVG sin ancho propio. */
+article :deep(table img) { max-height: 24cqh; margin: 0 auto; }
+article :deep(p > img[src$=".svg"]), article :deep(p > img[src^="data:image/svg"]) { width: 100%; max-height: 40cqh; object-fit: contain; }
 
 .diapo { position: relative; }
 .portada article { display: flex; flex-direction: column; justify-content: center; padding-right: 36cqw; }

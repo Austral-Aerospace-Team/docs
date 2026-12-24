@@ -23,12 +23,31 @@ Los [requisitos internos de electrónica](requisitos-electronica.md) distinguen 
 | [Control](electronica/modulos/mod-002-control.md) | Interpreta las lecturas e informa el estado de detección. |
 | [Alimentación](electronica/modulos/mod-003-alimentacion.md) | Energía para sensado y control. |
 
-Son tres responsabilidades, no una decisión de fabricar tres placas. La [capacidad de ensayo en banco](requisitos-electronica.md#ensayo-en-banco) es necesaria desde la primera versión y atraviesa los módulos.
+Son tres responsabilidades, no una decisión de fabricar tres placas. La [capacidad de ensayo en tierra](requisitos-electronica.md#ensayo-en-tierra) es necesaria desde la primera versión y atraviesa los módulos.
+
+## Organización actual de Electrónica para investigar
+
+**Hecho de organización (sesión de trabajo del departamento):** Electrónica se dividió en cuatro responsables de investigación por módulo conceptual, para debatir propuestas. Esta división sirve para repartir la investigación; no reemplaza los tres módulos funcionales de arriba ni decide placas ni componentes.
+
+| Responsable | Módulo conceptual | Dónde se registra |
+| --- | --- | --- |
+| Facu | Acelerómetro | [MOD-001 — Sensado](electronica/modulos/mod-001-sensado.md) |
+| Mateo (Mate) | Altímetro (barómetro) | [MOD-001 — Sensado](electronica/modulos/mod-001-sensado.md) |
+| Flor | Controlador | [MOD-002 — Control](electronica/modulos/mod-002-control.md) |
+| Cuchu | Alimentación | [MOD-003 — Alimentación](electronica/modulos/mod-003-alimentacion.md) |
+
+El altímetro y el acelerómetro siguen siendo funciones de Sensado. Control y Alimentación conservan sus notas.
 
 ## Decisiones por evaluar
 
-**Propuesta para FR-1:** empezar con un solo método de detección de apogeo y probarlo antes de sumar otros. Para una etapa posterior, el equipo propone declarar el apogeo cuando una mayoría de los métodos lo indique. El altímetro y el acelerómetro son los sensores previstos; el giroscopio es solo una posibilidad. Varios métodos no implican necesariamente varias placas ni mediciones independientes. Queda por definir cómo se verificará cada método. La propuesta se refiere a declarar el apogeo; la interfaz con recuperación sigue pendiente (FR-3).
+**Propuesta para FR-1:** empezar con un solo método de detección de apogeo —la tendencia de altura del altímetro barométrico— y probarlo antes de sumar otros. Para una etapa posterior, el enfoque multi-método previsto **no es lógica AND** (unanimidad): una falla en un sensor vetaría el disparo y bajaría la confiabilidad. La propuesta a discutir es una **votación ponderada con umbral**: declarar el apogeo cuando se alcance una cierta cantidad de OK según pesos calibrados. El altímetro y el acelerómetro son los sensores previstos; el giroscopio es solo una posibilidad. Varios métodos no implican necesariamente varias placas ni mediciones independientes. Queda por definir cómo se verificará cada método, los pesos y el umbral. La propuesta se refiere a declarar el apogeo; la interfaz con recuperación sigue pendiente (FR-3). El detalle está en [propuestas de apogeo](propuestas-apogeo.md).
 
-**Antecedente:** [primer lanzamiento](../primer-lanzamiento.md).
+**Propuesta de trabajo de Electrónica:** armar, validar y testear el circuito en la mesa, y trabajar el montaje mecánico en paralelo. El diseño final de la PCB queda para cuando otros departamentos congelen las medidas (`NFR-4`) y la interfaz con Recuperación (`FR-3`). Ver [requisitos internos](requisitos-electronica.md).
 
-**Próxima reunión de electrónica:** [comparar las propuestas y elegir el primer método de detección de apogeo](propuestas-apogeo.md).
+**Antecedente:** [primer lanzamiento](../primer-lanzamiento.md). La hipótesis de la falla de ese vuelo sigue pendiente de confirmación formal.
+
+**Puertos estáticos (propuesta):** el barómetro necesita venteo hacia el exterior. Ver [puertos estáticos](puertos-estaticos.md). Las medidas finales dependen de `NFR-4`.
+
+**Presentación para la reunión de Electrónica:** [selección y uso del altímetro](../../presentaciones/altimetro-seleccion-uso.md).
+
+**Próxima reunión de electrónica:** [comparar las propuestas y elegir el primer método de detección de apogeo](propuestas-apogeo.md); en la misma línea, revisar la [selección y el uso del altímetro](../../presentaciones/altimetro-seleccion-uso.md).

@@ -67,7 +67,7 @@ Pueden terminar en una placa, en tres o en otra combinación. Eso todavía no es
 
 ---
 
-## Qué queremos poder ver en el banco de pruebas
+## Qué queremos poder ver en la mesa de pruebas
 
 Para cada ensayo:
 

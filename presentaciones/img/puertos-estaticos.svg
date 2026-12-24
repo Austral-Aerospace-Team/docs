@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" role="img" aria-labelledby="titulo desc">
+  <title id="titulo">Puertos estáticos en el fuselaje</title>
+  <desc id="desc">Vista lateral y corte del cohete con agujeros bajo la ojiva, mamparo sellado y sensor protegido de la luz directa.</desc>
+  <rect width="980" height="470" rx="18" fill="#f4f7fb"/>
+  <text x="36" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#16324f">Agujeros de venteo</text>
+  <text x="36" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#3d5670">El sensor tiene que leer el aire de afuera, no el aire encerrado.</text>
+
+  <text x="250" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324f">Vista lateral</text>
+  <path d="M58 214 L128 158 L430 158 L430 270 L128 270 Z" fill="#d9e6f5" stroke="#16324f" stroke-width="3"/>
+  <path d="M58 214 L128 158 L128 270 Z" fill="#9fc0df" stroke="#16324f" stroke-width="3"/>
+  <line x1="300" y1="158" x2="300" y2="270" stroke="#16324f" stroke-width="4"/>
+  <circle cx="168" cy="176" r="7" fill="#ffffff" stroke="#16324f" stroke-width="2"/>
+  <circle cx="196" cy="176" r="7" fill="#ffffff" stroke="#16324f" stroke-width="2"/>
+  <text x="182" y="150" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">agujeros visibles</text>
+  <text x="214" y="232" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">bahía del sensor</text>
+  <text x="365" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">paracaídas</text>
+  <text x="300" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">mamparo sellado</text>
+  <line x1="160" y1="300" x2="204" y2="300" stroke="#c0392b" stroke-width="2"/>
+  <text x="182" y="320" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#8e241c">bajo la ojiva</text>
+
+  <text x="710" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#16324f">Corte, mirando de frente</text>
+  <circle cx="710" cy="236" r="104" fill="#e7eef6" stroke="#16324f" stroke-width="3"/>
+  <circle cx="710" cy="132" r="8" fill="#ffffff" stroke="#16324f" stroke-width="2"/>
+  <circle cx="814" cy="236" r="8" fill="#ffffff" stroke="#16324f" stroke-width="2"/>
+  <circle cx="710" cy="340" r="8" fill="#ffffff" stroke="#16324f" stroke-width="2"/>
+  <circle cx="606" cy="236" r="8" fill="#ffffff" stroke="#16324f" stroke-width="2"/>
+  <text x="748" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#16324f">4 a 90°</text>
+  <rect x="678" y="222" width="64" height="34" rx="4" fill="#1f6f8b"/>
+  <text x="710" y="244" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff">sensor</text>
+  <path d="M652 210 Q710 190 768 210" fill="none" stroke="#c0392b" stroke-width="3"/>
+  <text x="710" y="182" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#8e241c">sin luz directa</text>
+  <text x="710" y="372" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#3d5670">o 3 agujeros a 120°</text>
+
+  <rect x="36" y="400" width="908" height="48" rx="10" fill="#ffffff" stroke="#c5d4e4"/>
+  <text x="56" y="430" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#16324f">Sin rebabas. El chip no recibe sol directo. El tamaño exacto espera las medidas de la bahía.</text>
+</svg>

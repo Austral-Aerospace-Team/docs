@@ -8,7 +8,7 @@ estado: publicado
 
 Reunión de electrónica · Próximo cohete (base modular)
 
-Cómo pasamos de más de 30 sensores comerciales a una propuesta concreta para probar en banco.
+Cómo pasamos de más de 30 sensores comerciales a una propuesta concreta para probar en la mesa.
 
 ---
 
@@ -35,11 +35,11 @@ Cómo pasamos de más de 30 sensores comerciales a una propuesta concreta para p
 ## Qué necesita nuestro cohete
 
 - **Misión:** meta interna de **1 a 1,5 km** (primera prueba en DACE, objetivo principal LASC). Ver [resumen de la iteración](../iteraciones/base-modular/resumen.md).
-- **Prioridad:** empezar con una base chica, modular y **probada de punta a punta en banco** (`NFR-5`). Ver [requisitos de electrónica](../iteraciones/base-modular/requisitos-electronica.md).
+- **Prioridad:** empezar con una base chica, modular y **probada de punta a punta en tierra** (`NFR-5`). Ver [requisitos de electrónica](../iteraciones/base-modular/requisitos-electronica.md).
 - **Datos que todavía faltan (`Por confirmar`):** aún no hay simulaciones en OpenRocket para saber el pico exacto de aceleración.
 - **Fabricación abierta (`Por confirmar`):** todavía no se definió si haremos **PCB** o **placa perforada** (depende de conseguir sponsor).
 
-> Hoy no buscamos "el sensor con el mejor papel": buscamos el que mejor equilibra medición, pruebas en banco y acceso real desde Argentina.
+> Hoy no buscamos "el sensor con el mejor papel": buscamos el que mejor equilibra medición, pruebas en tierra y acceso real desde Argentina.
 
 ---
 
@@ -98,7 +98,7 @@ No alcanza con medir: importa **qué tan limpia y repetible** es la señal.
 
 ## Criterio 4 · Frecuencia, filtrado y sync (17%)
 
-Responde directo al ensayo obligatorio en banco (`NFR-5`): saber **qué se leyó, cuándo se leyó y cuándo se avisó el apogeo**.
+Responde directo al ensayo obligatorio en tierra (`NFR-5`): saber **qué se leyó, cuándo se leyó y cuándo se avisó el apogeo**.
 
 - **Frecuencia (`Hz`):** cuántas lecturas por segundo genera el sensor (para cohetería suelen bastar **100 a 500 Hz**).
 - **Filtro interno (pasa-bajos):** limpia vibraciones muy rápidas del motor para que no aparezcan como oscilaciones falsas.
@@ -113,7 +113,7 @@ Los sensores digitales hablan por **`I2C`** (2 cables, fácil de compartir) o **
 
 <img src="/presentaciones/acelerometro/chip-vs-breakout.svg" alt="Comparación entre un chip suelto LGA/QFN de unos 3 mm sin patitas y un módulo breakout comercial con pines de 2,54 mm">
 
-- Con la decisión PCB vs. placa perforada todavía abierta, un **breakout comercial** con pines y librerías maduras reduce mucho el riesgo de no llegar a probar en banco.
+- Con la decisión PCB vs. placa perforada todavía abierta, un **breakout comercial** con pines y librerías maduras reduce mucho el riesgo de no llegar a probar antes de volar.
 
 ---
 
@@ -132,7 +132,7 @@ Un motor sólido sacude fuerte la electrónica y la apertura del paracaídas gen
 
 La selección no mira 1 chip suelto, sino si el equipo puede **comprar y reponer** sensores reales desde Argentina.
 
-- **Pensar en 2–3 unidades:** una para ensayos en banco, una para vuelo y al menos una de repuesto.
+- **Pensar en 2–3 unidades:** una para ensayos en tierra, una para vuelo y al menos una de repuesto.
 - **Stock y aduana:** comparar envío y demoras frente al calendario previsto (DACE → LASC).
 - **Evitar clones:** módulos genéricos muy baratos suelen traer chips remarcados con mucho más ruido.
 - **Ciclo de vida:** descartar modelos **obsoletos / `EOL`** para no rediseñar la placa en la próxima iteración.
@@ -224,10 +224,10 @@ Pesos acordados cruzando la votación de **Facu**, tres modelos independientes y
 ## Disponibilidad real y estrategia de compra
 
 - **Realidad en Argentina:** casi ninguno de los sensores del segmento medio-alto (**±24–64 g**) se consigue con stock local rápido para empezar a desarrollar (en MercadoLibre predominan módulos de ±16 g o envíos internacionales caros).
-- **Para arrancar rápido en banco:** usar un **`MPU-6050`** (económico y con stock inmediato en el país) para probar lecturas, timestamps e interfaz (`NFR-5`) sin frenar el desarrollo; gracias a la arquitectura modular (`MOD-001`), luego se reemplaza el bloque de sensado.
+- **Para arrancar rápido en la mesa:** usar un **`MPU-6050`** (económico y con stock inmediato en el país) para probar lecturas, timestamps e interfaz (`NFR-5`) sin frenar el desarrollo; gracias a la arquitectura modular (`MOD-001`), luego se reemplaza el bloque de sensado.
 - **Para el vuelo definitivo:** cuando el equipo defina los 4 componentes esenciales (**microcontrolador, altímetro, acelerómetro y baterías**), hacer **un único pedido consolidado** a un distribuidor internacional como **DigiKey** (ej. breakout [`Adafruit 4692` · `1528-4692-ND`](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4692/13250946), **USD 12,50** con pines incluidos) o vía importador local para repartir el costo de envío y traer 2–3 unidades.
 
-> De esta forma avanzamos hoy en banco sin pagar sobreprecios locales ni frenar el cronograma esperando aduana.
+> De esta forma avanzamos hoy en la mesa sin pagar sobreprecios locales ni frenar el cronograma esperando aduana.
 
 ---
 
@@ -235,12 +235,12 @@ Pesos acordados cruzando la votación de **Facu**, tres modelos independientes y
 
 Dos caminos según lo que confirme el equipo sobre fabricación:
 
-- **Propuesta A · Placa perforada / prototipo rápido:** elegir **`LSM6DSO32`** (breakout Adafruit ~USD 12,50 c/u) para arrancar pruebas en banco cuanto antes. *(Alternativa si se busca doble rango: `LSM6DSV320X` con adaptador DIL24.)*
+- **Propuesta A · Placa perforada / prototipo rápido:** elegir **`LSM6DSO32`** (breakout Adafruit ~USD 12,50 c/u) para arrancar pruebas en la mesa cuanto antes. *(Alternativa si se busca doble rango: `LSM6DSV320X` con adaptador DIL24.)*
 - **Propuesta B · PCB propia ensamblada (PCBA con sponsor):** elegir **`ICM-45686`** (o `LSM6DSV320X`), ya que el chip suelto ronda USD 5–9 y ofrece ~3× menos ruido y mejor inmunidad a vibraciones.
 
 ### Para cerrar en la reunión
 
-- [ ] Confirmar si arrancamos el desarrollo inicial en banco con **`MPU-6050`** mientras se cierran los demás componentes.
+- [ ] Confirmar si arrancamos el desarrollo inicial en la mesa con **`MPU-6050`** mientras se cierran los demás componentes.
 - [ ] Confirmar **placa perforada vs. PCB ensamblada** y presupuesto para 2–3 unidades.
 - [ ] Coordinar el **pedido conjunto a DigiKey** (u otro distribuidor / importador local) una vez definidos microcontrolador, altímetro, acelerómetro y baterías.
 - [ ] Validar el pico `g` estimado cuando estén las simulaciones de OpenRocket (`Por confirmar`).
