@@ -8,7 +8,9 @@ ELECTRÓNICA
 
 # ¿Qué cerebrito le ponemos a la nave?
 
-Cuatro opciones, con sus pros, sus contras y cuánto cuestan
+Seis opciones, con sus pros, sus contras y cuánto cuestan
+
+**Resultado de la reunión:** quedaron tres, ESP32, ESP32-S3 y XIAO ESP32-S3. Falta elegir. Ver [SEL-003](../iteraciones/base-modular/electronica/selecciones/sel-003-controlador.md).
 
 ---
 

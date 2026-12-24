@@ -17,7 +17,7 @@ revision: en-revision
 
 **Recomendación para discutir:** empezar con **A**, conservando ambas señales en los ensayos para poder evaluar B o C sobre el mismo caso. El punto de partida propuesto es un único sensor simple: el **altímetro barométrico**. Recién después se sumarían métodos físicamente no correlacionados. Esto no requiere decidir hoy una placa DATA ni incorporar almacenamiento de vuelo. El giroscopio mide giro, no altura: antes de incluirlo habría que mostrar qué duda sobre orientación resolvería. Kalman queda como último paso opcional.
 
-La [presentación de selección y uso del altímetro](../../presentaciones/altimetro-seleccion-uso.md) reúne las alternativas de sensor y el uso práctico en el cohete.
+La [presentación de selección y uso del altímetro](../../presentaciones/altimetro-seleccion-uso.md) reúne las alternativas de sensor y el uso práctico en el cohete. El sensor ya está elegido: BMP390, con BMP388 como plan B ([SEL-001](electronica/selecciones/sel-001-altimetro.md)). El método de detección sigue pendiente.
 
 ## Enfoque multi-método: votación ponderada, no unanimidad
 

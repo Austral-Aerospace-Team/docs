@@ -10,6 +10,8 @@ Reunión de electrónica · Próximo cohete (base modular)
 
 Cómo pasamos de más de 30 sensores comerciales a una propuesta concreta para probar en la mesa.
 
+**Resultado de la reunión:** MPU6050 como opción barata para pruebas; LSM6DSO32 como alternativa. La selección para el vuelo sigue abierta. Ver [SEL-002](../iteraciones/base-modular/electronica/selecciones/sel-002-acelerometro.md).
+
 ---
 
 ## ¿Qué es un acelerómetro?
