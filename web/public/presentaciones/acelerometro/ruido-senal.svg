@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <!-- Fondo -->
+  <rect width="920" height="350" rx="18" fill="#11223b" stroke="#274368" stroke-width="2"/>
+
+  <!-- Gráfico izquierdo: Bajo ruido -->
+  <g transform="translate(28,28)">
+    <rect width="418" height="294" rx="14" fill="#0c1a2e" stroke="#4fd18b" stroke-width="2"/>
+    <text x="22" y="34" fill="#4fd18b" font-size="17" font-weight="700">Bajo ruido (~70 µg/√Hz)</text>
+    <text x="22" y="56" fill="#9ab0cc" font-size="13">Señal limpia cerca del apogeo (0 g)</text>
+
+    <!-- Grid -->
+    <line x1="46" y1="90" x2="392" y2="90" stroke="#1e3452" stroke-width="1"/>
+    <line x1="46" y1="150" x2="392" y2="150" stroke="#476182" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="46" y1="210" x2="392" y2="210" stroke="#1e3452" stroke-width="1"/>
+    <line x1="46" y1="78" x2="46" y2="232" stroke="#476182" stroke-width="1.5"/>
+    <text x="38" y="154" text-anchor="end" fill="#e8edf5" font-size="12" font-weight="600">0 g</text>
+
+    <!-- Señal casi recta con micro-temblor -->
+    <polyline points="46,151 62,149 78,151 94,150 110,149 126,152 142,149 158,150 174,148 190,151 206,150 222,149 238,151 254,149 270,150 286,151 302,149 318,150 334,149 350,151 366,150 382,149 392,150"
+              fill="none" stroke="#4fd18b" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Escalon fino -->
+    <g transform="translate(22,248)">
+      <rect width="374" height="30" rx="7" fill="#132d2b"/>
+      <text x="187" y="20" text-anchor="middle" fill="#b8f2d1" font-size="12.5" font-weight="600">Fácil distinguir cambios chicos de aceleración</text>
+    </g>
+  </g>
+
+  <!-- Gráfico derecho: Ruido alto + deriva -->
+  <g transform="translate(474,28)">
+    <rect width="418" height="294" rx="14" fill="#0c1a2e" stroke="#e86c6c" stroke-width="2"/>
+    <text x="22" y="34" fill="#e86c6c" font-size="17" font-weight="700">Ruido alto (~300+ µg/√Hz) + deriva</text>
+    <text x="22" y="56" fill="#9ab0cc" font-size="13">Temblor fuerte y corrimiento del cero (bias)</text>
+
+    <!-- Grid -->
+    <line x1="46" y1="90" x2="392" y2="90" stroke="#1e3452" stroke-width="1"/>
+    <line x1="46" y1="150" x2="392" y2="150" stroke="#476182" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="46" y1="210" x2="392" y2="210" stroke="#1e3452" stroke-width="1"/>
+    <line x1="46" y1="78" x2="46" y2="232" stroke="#476182" stroke-width="1.5"/>
+    <text x="38" y="154" text-anchor="end" fill="#e8edf5" font-size="12" font-weight="600">0 g</text>
+
+    <!-- Línea de deriva térmica (tendencia del cero que se corre) -->
+    <line x1="46" y1="150" x2="392" y2="112" stroke="#e0a526" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="388" y="102" text-anchor="end" fill="#e0a526" font-size="11.5" font-weight="700">deriva por temperatura</text>
+
+    <!-- Señal ruidosa sobre la línea que deriva -->
+    <polyline points="46,162 56,132 66,170 76,126 86,166 96,128 106,174 116,120 126,162 136,118 146,166 156,114 166,158 176,112 186,160 196,106 206,148 216,104 226,146 236,102 246,144 256,98 266,138 276,94 286,140 296,90 306,134 316,86 326,132 336,84 346,128 356,82 366,126 376,78 392,122"
+              fill="none" stroke="#e86c6c" stroke-width="2.4" stroke-linejoin="round"/>
+
+    <!-- Pie -->
+    <g transform="translate(22,248)">
+      <rect width="374" height="30" rx="7" fill="#321b22"/>
+      <text x="187" y="20" text-anchor="middle" fill="#f5baba" font-size="12.5" font-weight="600">El error se acumula si calculamos velocidad</text>
+    </g>
+  </g>
+</svg>
