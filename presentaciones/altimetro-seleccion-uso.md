@@ -51,10 +51,6 @@ Detalle: [propuestas de apogeo](../iteraciones/base-modular/propuestas-apogeo.md
 
 ## Qué no usar para el apogeo
 
-| ![BMP180](img/bmp180.jpg) |
-| :---: |
-| **BMP180**<br>~0,5–6 USD |
-
 - **BMP180 (~0,5–6 USD):** obsoleto, descartado.
 
 ![Qué no usar para detectar el apogeo](img/no-usar.svg)

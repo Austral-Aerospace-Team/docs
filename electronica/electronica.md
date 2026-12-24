@@ -17,4 +17,4 @@ Un **módulo** agrupa funciones relacionadas. Un **componente abstracto** descri
 
 Los requisitos viven en [Competencias](../competencias/competencias.md). Las notas de módulos, selecciones y circuitos viven dentro de la [iteración](../iteraciones/iteraciones.md) donde se usan. Si una elección necesita guardar su contexto y sus alternativas, enlazá una [decisión](../plantillas/decision.md).
 
-Para la iteración actual, el punto de partida de Sensado y la comparación de barómetros están en [MOD-001](../iteraciones/base-modular/electronica/modulos/mod-001-sensado.md) y en la [presentación del altímetro](../presentaciones/altimetro-seleccion-uso.md). La selección concreta se registra cuando el equipo compare opciones en banco.
+Para la iteración actual, el punto de partida de Sensado y la comparación de barómetros están en [MOD-001](../iteraciones/base-modular/electronica/modulos/mod-001-sensado.md) y en la [presentación del altímetro](../presentaciones/altimetro-seleccion-uso.md). La selección concreta se registra cuando el equipo compare opciones en la mesa.

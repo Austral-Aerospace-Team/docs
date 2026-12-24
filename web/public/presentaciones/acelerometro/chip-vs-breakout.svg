@@ -93,7 +93,7 @@
 
     <!-- Etiqueta inferior -->
     <rect x="28" y="218" width="334" height="58" rx="9" fill="#112926"/>
-    <text x="195" y="243" text-anchor="middle" fill="#b8f2d1" font-size="13.5" font-weight="700">Listo para banco y placa perforada</text>
+    <text x="195" y="243" text-anchor="middle" fill="#b8f2d1" font-size="13.5" font-weight="700">Listo para la mesa y placa perforada</text>
     <text x="195" y="263" text-anchor="middle" fill="#9bd9b7" font-size="12">Trae regulador, librerías probadas y fácil reemplazo</text>
   </g>
 </svg>
